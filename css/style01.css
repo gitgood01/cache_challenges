@@ -5,7 +5,7 @@ body {
   background-color: lightblue;
 }
 
-banner-img {
+.banner-img {
   background-image: url('images/bannertimer');
   background-size: cover;       /* Scales the image to fill the container without stretching */
   background-position: center;  /* Keeps the center of the image visible when cropped */
