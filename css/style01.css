@@ -5,20 +5,11 @@ body {
   background-color: lightblue;
 }
 
-.banner-img {
-  background-image: url('images/bannertimer');
-  background-size: cover;       /* Scales the image to fill the container without stretching */
-  background-position: center;  /* Keeps the center of the image visible when cropped */
-  background-repeat: no-repeat; /* Prevents the image from tiling */
-  
-  width: 100%;
-  height: 400px;                /* Adjust height (or use 50vh / 100vh for screen-relative height) */
-  
-  /* Optional: Center text inside the banner */
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: white;
+.fullscreen-img {
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover; 
+  display: block;
 }
 
 h2, p {
